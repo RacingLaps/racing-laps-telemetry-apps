@@ -1,6 +1,6 @@
 # RacingLaps
 
-RacingLaps saves the laps you drive and shows them on the RacingLaps website: your sessions, lap times,
+RacingLaps saves the laps you drive and shows them on [www.racinglaps.nl](https://www.racinglaps.nl): your sessions, lap times,
 sectors, leaderboards per track and telemetry to compare laps.
 
 This repository hosts the downloads of the RacingLaps desktop app, the collector that reads your game's
@@ -30,7 +30,7 @@ Get the latest version from the [releases](https://github.com/RacingLaps/racing-
 
 ## Set up
 
-1. Sign in on the RacingLaps website and copy your API key from your account page (or use **Collector → Send API
+1. Sign in on [www.racinglaps.nl](https://www.racinglaps.nl) and copy your API key from your account page (or use **Collector → Send API
    key** on the website).
 2. Start the desktop app and paste the API key in its settings. Save.
 3. Set up your game:
@@ -39,7 +39,7 @@ Get the latest version from the [releases](https://github.com/RacingLaps/racing-
    - **ACC / AC EVO**: nothing to set in the game. Leave the **ACC / AC EVO** setting of the app on, and start
      the game on the same PC.
 4. Drive. The app's status shows which game it receives and which session you're in.
-5. On the website, pick your game at the top of the menu (F1 23, F1 24, F1 25, ACC or AC EVO) to see its
+5. On www.racinglaps.nl, pick your game at the top of the menu (F1 23, F1 24, F1 25, ACC or AC EVO) to see its
    sessions, laps and leaderboards.
 
 ## What you see per game
