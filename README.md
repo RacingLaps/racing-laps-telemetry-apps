@@ -30,8 +30,7 @@ Get the latest version from the [releases](https://github.com/RacingLaps/racing-
 
 ## Set up
 
-1. Sign in on [www.racinglaps.nl](https://www.racinglaps.nl) and copy your API key from your account page (or use **Collector → Send API
-   key** on the website).
+1. Sign in on [www.racinglaps.nl](https://www.racinglaps.nl) and copy your API key from the **Collector** page.
 2. Start the desktop app and paste the API key in its settings. Save.
 3. Set up your game:
    - **F1 23 / 24 / 25**: in the game, open *Settings → Telemetry*, turn UDP telemetry on and enter the IP
